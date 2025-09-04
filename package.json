@@ -1,0 +1,20 @@
+{
+  "name": "app-con-websockets",
+  "version": "1.0.0",
+  "main": "index.js",
+  "engines": {
+    "node": "14.17.0",
+    "npm": "10.2.4"
+  },
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.1",
+    "socket.io": "^4.8.1"
+  }
+}
